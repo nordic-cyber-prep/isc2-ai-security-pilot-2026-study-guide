@@ -1,4 +1,4 @@
-# Study Guide for the ISC2 AI Security Certification Pilot (2026 Domain Outline)
+# Study Guide for the ISC2 AI Security Certification Pilot (2026-2027 Pilot · Oct 2026 Domain Outline)
 
 *Independent practice and study material by Nordic Cyber Compliance Press. Not affiliated with, endorsed by, or sponsored by ISC2, Inc. ISC2 is a registered trademark of ISC2, Inc. Includes an author-disclosed Udemy practice link below.*
 
@@ -147,4 +147,4 @@ A senior-level architectural study guide, three exam-day decision tables, a **pr
 
 1. **Printable 1-Page Reference:** [Download `isc2_ai_security_2026_cheat_sheet.pdf`](./isc2_ai_security_2026_cheat_sheet.pdf) for last-day review.
 2. **Free 12-Question Domain Diagnostic:** [Run the Browser Readiness Check](https://exams.nordiccyberpress.workers.dev/isc2-ai-security-pilot-2026.html) across all 6 published domains.
-3. **Full 600-Question Udemy Practice Suite (Author Referral Link):** [Open 6 Practice Tests (3 Full 160-Question / 180-Minute Timed Mocks + 3 Focused 40-Question Domain Drills)](https://www.udemy.com/course/practice-exams-for-the-isc2-ai-security-certification/?referralCode=27B1B6C6051998F2F990) *(open in a desktop browser for standard checkout pricing).*
+3. **Full 600-Question Udemy Practice Suite (Author Referral Link):** [Open 6 Practice Tests (3 Full 160-Question / 180-Minute Timed Mocks + 3 Focused 40-Question Domain Drills)](https://www.udemy.com/course/practice-exams-for-the-isc2-ai-security-certification/?referralCode=27B1B6C6051998F2F990) *(or open via the free diagnostic hub above to auto-apply any active direct instructor discount).*
